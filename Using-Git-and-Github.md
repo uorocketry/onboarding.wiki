@@ -8,10 +8,10 @@ Github is a remote for git, it's a convenient way for us to use git and manage a
 ## Getting started
 1. in terminal type `git config --global user.email "youremail@uottawa.ca"`
 2. type `git config --global user.name "Firstname Lastname"`
-3. type `cat ~/.ssh/id_rsa`
+3. type `cat ~/.ssh/id_rsa.pub`
   - if the output is `cat: /Users/buzulio/.ssh/id_rsa: No such file or directory`
     - type `ssh-keygen -t rsa -b 4096 -C "your_email@uottawa.ca"`
-    - type `cat ~/.ssh/id_rsa` again after it's done and copy the output
+    - type `cat ~/.ssh/id_rsa.pub` again after it's done and copy the output
 4. go to https://github.com/settings/keys and click on New SSH Key in the top right
 5. call the key whatever you want and copy the output from `3.` there
 
