@@ -3,5 +3,13 @@ Here's how we suggest you set up your environment (this will be different for di
 ### Mac OS
 
 ### Windows
-
+If you're using windows we recommend you use windows subsystem on linux (WSL).
+Here's how to install it:
+1. enable [developer mode](https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development#accessing-settings-for-developers)
+2. follow this [guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+3. open bash on WSL and get it set up (with a username and password)
+4. enter the command `sudo apt install build-essential` and put in the new password you just set up 
+5. get a text editor of some kind, we suggest [atom](https://atom.io/) but you can use whatever works for you. 
 ### Linux
+1. open terminal and enter the command `sudo apt install build-essential`
+2. get a text editor of some kind, we suggest [atom](https://atom.io/) but you can use whatever works for you. 
