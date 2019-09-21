@@ -31,4 +31,7 @@ Github is a remote for git, it's a convenient way for us to use git and manage a
 12. push your changes with `git push origin branch-name`
 
 ## Getting your change reviewed 
-1. go to 
+1. go to https://github.com/uorocketry/onboarding/pulls
+2. create a new pull request for your branch 
+3. add the `software-reviewers` team to the reviewers for your changes 
+4. after it's approved by 2 people click `merge`
